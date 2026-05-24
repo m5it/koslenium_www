@@ -1,0 +1,8 @@
+{
+  "id": "1779592388.9999444",
+  "title": "Create Executable Fat JAR",
+  "instructions": "Configure the Maven project to build an executable \"fat\" JAR containing all dependencies using the Maven Shade Plugin.",
+  "startTimestamp": 1779592388.99998,
+  "endTimestamp": null,
+  "tasks": {}
+}
