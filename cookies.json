@@ -1,9 +1,0 @@
-[{
-  "path": "/",
-  "maxAge": -1,
-  "domain": "www.lokkal.com",
-  "name": "PHPSESSID",
-  "httpOnly": false,
-  "secure": false,
-  "value": "91c101e12ca6bc45b2e28f48939a57b2"
-}]
