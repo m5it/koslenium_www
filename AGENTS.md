@@ -24,6 +24,7 @@ mvn test
 | `--clear-cookies` | Clear cookies (with URL: clear then fetch) |
 | `--links` | Extract anchor links from HTML |
 | `--text` | Strip HTML, show readable text |
+| `--source` | Show raw HTML (bypasses captcha check) |
 | `-o <file>` | Save output to file |
 | `-h` / `--help` | Show help |
 |
